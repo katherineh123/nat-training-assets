@@ -1,0 +1,11 @@
+workflows
+math_tools_eval
+ragtime_eval
+**/data
+**/.ipynb_checkpoints
+**/scripts
+**/.venv
+Makefile
+.env
+rag_db
+.mypy_cache
